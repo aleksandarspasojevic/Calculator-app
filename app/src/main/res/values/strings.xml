@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Aleksandrov kalkulator</string>
+    <string name="history_title">Istorija</string>
+    <string name="history_empty_title">Nema sačuvanih računanja</string>
+    <string name="history_empty_subtitle">Vaši završeni izrazi će se pojaviti ovde za brz povratak.</string>
+    <string name="clear_history">Obriši istoriju</string>
+    <string name="scientific_mode">Naučni režim</string>
+    <string name="basic_mode">Osnovni režim</string>
+    <string name="degree_mode">DEG</string>
+    <string name="radian_mode">RAD</string>
+    <string name="inverse_mode">INV</string>
+    <string name="copy_result">Kopiraj rezultat</string>
+    <string name="copied_to_clipboard">Rezultat kopiran</string>
+    <string name="error_divide_by_zero">Deljenje nulom</string>
+    <string name="error_domain">Neispravan domen</string>
+    <string name="error_syntax">Neispravan izraz</string>
+    <string name="error_overflow">Prekoračenje</string>
+    <string name="theme_toggle">Promeni temu</string>
+    <string name="cd_backspace">Obriši poslednji karakter</string>
+    <string name="cd_equals">Izračunaj rezultat</string>
+    <string name="cd_clear_all">Obriši sve</string>
+    <string name="cd_history">Otvori istoriju računanja</string>
+    <string name="cd_close">Zatvori</string>
+    <string name="cd_toggle_scientific">Prikaži ili sakrij naučne funkcije</string>
+    <string name="cd_insert_history_item">Ubaci izraz %1$s</string>
+</resources>

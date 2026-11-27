@@ -1,0 +1,6 @@
+{
+  "name": "Aleksandrov kalkulator",
+  "description": "Moderan osnovni i naučni kalkulator sa istorijom računanja, pregledom rezultata uživo i podrškom za svetlu i tamnu temu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
